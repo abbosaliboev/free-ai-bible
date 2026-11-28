@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-28
+
+- Reviewed Cohere at documentation level: free trial keys (1,000 API calls/month, 20 chat req/min per model, evaluation use only).
+- Reviewed Together AI at documentation level and relabelled it `paid`: no free trial, $15 minimum credit purchase before API keys can be created.
+
 ## 2026-10-22
 
 - Migrated 48 existing entries into a structured catalog and added 24 resources: Qwen3, llama.cpp, MLX LM, vLLM, Aider, Continue, Docling, MarkItDown, Qdrant local/cloud, pgvector, Sentence Transformers, EmbeddingGemma, FLUX.1 schnell, whisper.cpp, faster-whisper, Qwen3-ASR, Qwen3-TTS, LiteLLM, Flowise, Dify, RAGFlow, Unsloth and smolagents.

@@ -80,6 +80,7 @@ No affiliate links. No paid placement. Open to everyone.
 | [**Groq**](https://console.groq.com) | Streaming chat & speech APIs | Model-specific free limits |
 | [**Google AI Studio**](https://aistudio.google.com) | Gemini text, vision & prototyping | Free on eligible models |
 | [**Mistral AI**](https://mistral.ai) | Experiment with Mistral models | Free plan; account limits apply |
+| [**Cohere**](https://cohere.com) | Chat, embed & rerank with Command models | Trial key: 1,000 calls/month |
 | [**Cerebras**](https://cerebras.ai) | Hosted LLM inference | Free tier with lower limits |
 | [**Cloudflare Workers AI**](https://developers.cloudflare.com/workers-ai) | Run inference at the edge | 10,000 neurons/day on eligible models |
 | [**OpenRouter**](https://openrouter.ai) | Try models through one API | 50 free-plan requests/day |
@@ -87,7 +88,7 @@ No affiliate links. No paid placement. Open to everyone.
 <details>
 <summary>🔎 More tools to explore — current free access needs a fresh check</summary>
 
-[Cohere](https://cohere.com) · [Together AI](https://together.ai) · [Novita AI](https://novita.ai)
+[Novita AI](https://novita.ai)
 
 Check the current plan before signing up. [Help update an entry →](CONTRIBUTING.md)
 
