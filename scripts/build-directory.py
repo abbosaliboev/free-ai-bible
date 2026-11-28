@@ -57,6 +57,7 @@ def render():
         'Dify': ('Create agents & RAG applications', 'Self-hosted · Dify license applies'),
         'smolagents': ('Build lightweight model-powered agents', 'Free framework; bring a model'),
         'vLLM': ('Serve supported LLMs yourself', 'Free software; server costs apply'),
+        'Cohere': ('Chat, embed & rerank with Command models', 'Trial key: 1,000 calls/month'),
     }
     lines = [f'**{len(rows)} resources to explore.** Search, filter and save your favorites in the [interactive directory](https://abbosaliboev.github.io/free-ai-bible/catalog.html).', '']
     for category, (anchor, title) in sections.items():
