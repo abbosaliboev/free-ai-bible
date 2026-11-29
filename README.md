@@ -323,3 +323,4 @@ If you found something useful:
 Open source · No affiliate links · No paid placement
 
 </div>
+- [FreeAIStack](https://aifreeaistack.com) — FreeAIStack - 14 free AI tools: resume optimizer, email assistant, content & image generators. No signup needed for most tools.
