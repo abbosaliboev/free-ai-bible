@@ -203,6 +203,7 @@ Check the current plan before signing up. [Help update an entry →](CONTRIBUTIN
 | [**Flowise**](https://github.com/FlowiseAI/Flowise) | Build AI workflows with a visual editor | Self-hosted core; model calls separate |
 | [**Dify**](https://github.com/langgenius/dify) | Create agents & RAG applications | Self-hosted · Dify license applies |
 | [**smolagents**](https://github.com/huggingface/smolagents) | Build lightweight model-powered agents | Free framework; bring a model |
+| [**Mint (CC0 3D + MCP)**](https://mint.gg/free-3d-models) | 8,573+ CC0 1.0 GLB 3D models + JSON catalog & hosted MCP server (`https://mcp.mint.gg/mcp`) | Free CC0 catalog & MCP read tools; custom generation metered |
 
 <a id="hosting-tools"></a>
 
