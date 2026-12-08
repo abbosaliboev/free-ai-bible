@@ -203,6 +203,7 @@ Check the current plan before signing up. [Help update an entry →](CONTRIBUTIN
 | [**Flowise**](https://github.com/FlowiseAI/Flowise) | Build AI workflows with a visual editor | Self-hosted core; model calls separate |
 | [**Dify**](https://github.com/langgenius/dify) | Create agents & RAG applications | Self-hosted · Dify license applies |
 | [**smolagents**](https://github.com/huggingface/smolagents) | Build lightweight model-powered agents | Free framework; bring a model |
+| [**IMBA Wallet Agent MCP**](https://github.com/IMBAwallet/agent-mcp) | Prepaid virtual Visa/MC cards, 150+ country eSIMs & gift cards for AI agents via Streamable HTTP MCP & OpenAPI 3.0.3 | MIT open-source; keyless Docs MCP (`https://imbawallet.com/mcp/docs`), prepaid Ed25519 Spend MCP |
 
 <a id="hosting-tools"></a>
 
