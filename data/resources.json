@@ -1051,5 +1051,25 @@
     "reviewed": "2026-10-22",
     "verification": "docs-reviewed",
     "tags": []
+  },
+  {
+    "id": "x-apikey",
+    "name": "X-APIKEY",
+    "url": "https://x-apikey.com/free-token",
+    "category": "llm",
+    "kind": "free-tier",
+    "card": "no",
+    "summary": "OpenAI-compatible gateway with a daily Free Token check-in for deepseek-v4.1-flash-1017 and hy4-flash, plus pay-as-you-go LLM, 4K image, XVoice TTS/STT and B2B catalog access from one key.",
+    "limits": "Daily check-in (CAPTCHA): 100 requests/day and 3,000,000 tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash, reset 00:00 UTC+7; referral bonus +50 requests and +2,000,000 tokens; credential auto-issued at https://api.x-apikey.com/v1.",
+    "source": "https://x-apikey.com/free-token",
+    "reviewed": "2026-12-23",
+    "verification": "docs-reviewed",
+    "tags": [
+      "api",
+      "openai-compatible",
+      "llm",
+      "image",
+      "tts"
+    ]
   }
 ]
