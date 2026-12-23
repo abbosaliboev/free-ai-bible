@@ -69,7 +69,7 @@ No affiliate links. No paid placement. Open to everyone.
 **☁️ Free tier** = hosted service with usage limits. **🖥️ Local** = run it yourself using your own hardware. Full limits, licenses and dated sources are in the [searchable directory](https://abbosaliboev.github.io/free-ai-bible/catalog.html).
 
 <!-- CATALOG:START -->
-**72 resources to explore.** Search, filter and save your favorites in the [interactive directory](https://abbosaliboev.github.io/free-ai-bible/catalog.html).
+**73 resources to explore.** Search, filter and save your favorites in the [interactive directory](https://abbosaliboev.github.io/free-ai-bible/catalog.html).
 
 <a id="llm-apis"></a>
 
@@ -83,6 +83,7 @@ No affiliate links. No paid placement. Open to everyone.
 | [**Cerebras**](https://cerebras.ai) | Hosted LLM inference | Free tier with lower limits |
 | [**Cloudflare Workers AI**](https://developers.cloudflare.com/workers-ai) | Run inference at the edge | 10,000 neurons/day on eligible models |
 | [**OpenRouter**](https://openrouter.ai) | Try models through one API | 50 free-plan requests/day |
+| [**X-APIKEY**](https://x-apikey.com/free-token) | OpenAI-compatible gateway with a daily Free Token check-in for deepseek-v4.1-flash-1017 and hy4-flash, plus pay-as-you-go LLM, 4K image, XVoice TTS/STT and B2B catalog access from one key. | free-tier |
 
 <details>
 <summary>🔎 More tools to explore — current free access needs a fresh check</summary>
