@@ -1051,5 +1051,24 @@
     "reviewed": "2026-10-22",
     "verification": "docs-reviewed",
     "tags": []
+  },
+  {
+    "id": "wireseal",
+    "name": "Wireseal",
+    "url": "https://wireseal.dev",
+    "category": "llm",
+    "kind": "free-tier",
+    "card": "no",
+    "summary": "Open-source OpenAI, Anthropic, and MCP gateway unifying 41 recurring zero-card free BYOK/OAuth providers with 0% markup and Ed25519 receipts.",
+    "limits": "0% platform markup; 1-120 RPM per Scoped Virtual Key. Upstream recurring free quotas depend on each connected provider.",
+    "source": "https://wireseal.dev/pricing.md",
+    "reviewed": "2026-12-24",
+    "verification": "docs-reviewed",
+    "tags": [
+      "api",
+      "router",
+      "mcp",
+      "open-source"
+    ]
   }
 ]
