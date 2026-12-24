@@ -211,6 +211,7 @@ Check the current plan before signing up. [Help update an entry →](CONTRIBUTIN
 | Tool | What you can do | Free access |
 |---|---|---|
 | [**vLLM**](https://github.com/vllm-project/vllm) | Serve supported LLMs yourself | Free software; server costs apply |
+| [LynxFlow](https://www.lynxflow.co/) | Free bilingual directory of 410 curated AI tools with daily link checks and open JSON API | Free |
 
 <details>
 <summary>🔎 More tools to explore — current free access needs a fresh check</summary>
